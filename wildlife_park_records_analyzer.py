@@ -41,7 +41,7 @@ INSERT INTO Animal VALUES
     (12, 'Rex', 'Reptile', 'Desert', 6, 2.2);
 
 INSERT INTO Keeper VALUES
-    1,'Aarav', 'India'),
+    (1,'Aarav', 'India'),
     (2,'Diya', 'India'),
     (3,'Meera', 'Kenya'),
     (4,'Kabir', 'Australia'),
